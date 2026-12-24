@@ -3,5 +3,4 @@
 Build image with:
 `docker buildx build . -t tofu`
 
-Run with:
-`docker container run --rm tofu:latest [ADD CMD HERE]`
+`./run.sh` is a wrapper which runs commands from the container.
